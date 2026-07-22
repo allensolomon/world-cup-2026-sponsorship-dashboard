@@ -1,0 +1,7 @@
+record_id,cycle_id,marketing_revenue_usd_millions,is_budget_projection,source_note,cycle_start_year,cycle_end_year,host_countries,total_teams,total_matches,total_venues,revenue_growth_pct
+1,2003-2006,714.0,False,FIFA official — pre-Russia era baseline,2003,2006,,,,,
+2,2007-2010,1072.0,False,FIFA official — South Africa 2010 cycle,2007,2010,South Africa,32.0,64.0,10.0,50.1
+3,2011-2014,1400.0,False,FIFA official — Brazil 2014 cycle,2011,2014,Brazil,32.0,64.0,12.0,30.6
+4,2015-2018,1660.0,False,FIFA official — Russia 2018 cycle,2015,2018,Russia,32.0,64.0,12.0,18.6
+5,2019-2022,1795.0,False,"FIFA official — Qatar 2022 cycle, confirmed actuals",2019,2022,Qatar,32.0,64.0,8.0,8.1
+6,2023-2026,2693.0,True,"FIFA original budget for 2023-2026 cycle; some outlets report revised range of $2.5-3.0B as tournament concluded — treat as directionally confirmed, not final audited figure until FIFA's next annual report",2023,2026,USA / Canada / Mexico,48.0,104.0,16.0,50.0

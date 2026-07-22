@@ -1,0 +1,7 @@
+RECORD_ID,CYCLE_ID,MARKETING_REVENUE_USD_MILLIONS,IS_BUDGET_PROJECTION,SOURCE_NOTE
+1,2003-2006,714.0,FALSE,FIFA official — pre-Russia era baseline
+2,2007-2010,1072.0,FALSE,FIFA official — South Africa 2010 cycle
+3,2011-2014,1400.0,FALSE,FIFA official — Brazil 2014 cycle
+4,2015-2018,1660.0,FALSE,FIFA official — Russia 2018 cycle
+5,2019-2022,1795.0,FALSE,"FIFA official — Qatar 2022 cycle, confirmed actuals"
+6,2023-2026,2693.0,TRUE,"FIFA original budget for 2023-2026 cycle; some outlets report revised range of $2.5-3.0B as tournament concluded — treat as directionally confirmed, not final audited figure until FIFA's next annual report"

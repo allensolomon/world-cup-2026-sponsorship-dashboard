@@ -1,0 +1,22 @@
+ORG_ID,ORG_NAME,INDUSTRY,ORG_TYPE,IS_FORTUNE_500
+1,Adidas,Apparel/Sportswear,Global,TRUE
+2,Coca-Cola,Beverages,Global,TRUE
+3,Visa,Payment Technology,Global,TRUE
+4,Qatar Airways,Airlines,Global,FALSE
+5,Aramco,Energy,Global,TRUE
+6,Hyundai-Kia,Automotive,Global,TRUE
+7,Lenovo,Technology,Global,TRUE
+8,Anheuser-Busch (Budweiser),Beverages/Alcohol,Global,TRUE
+9,Bank of America,Financial Services,Regional,TRUE
+10,McDonald's,Food Service,Global,TRUE
+11,Frito-Lay,Food/Snacks,Global,TRUE
+12,Mengniu Dairy,Food/Beverages,Global,TRUE
+13,Unilever,Consumer Goods,Global,TRUE
+14,Verizon,Telecommunications,Regional,TRUE
+15,Hisense,Electronics,Global,TRUE
+16,The Home Depot,Retail,Regional,TRUE
+17,Valvoline,Automotive,Regional,TRUE
+18,Rock-It Cargo,Logistics,Regional,FALSE
+19,Diageo,Beverages,Regional,TRUE
+20,Airbnb,Hospitality,Regional,FALSE
+21,American Airlines,Airlines,Regional,TRUE

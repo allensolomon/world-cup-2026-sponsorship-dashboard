@@ -1,0 +1,22 @@
+RECORD_ID,ORG_ID,TIER_ID,CYCLE_ID,IS_CONFIRMED,SOURCE_NOTE
+1,1,1,2023-2026,TRUE,FIFA Partner since 1970 — longest continuous World Cup sponsor
+2,2,1,2023-2026,TRUE,FIFA Partner since 1978
+3,3,1,2023-2026,TRUE,"FIFA Partner, rights extend through 2034"
+4,4,1,2023-2026,TRUE,FIFA Partner since 2018 cycle
+5,5,1,2023-2026,TRUE,"FIFA Partner, added for 2023-2026 cycle"
+6,6,1,2023-2026,TRUE,FIFA Partner
+7,7,1,2023-2026,TRUE,"FIFA Partner, added for 2023-2026 cycle"
+8,8,2,2023-2026,TRUE,World Cup Sponsor — AB InBev; Michelob Ultra is the on-tournament beer brand
+9,9,2,2023-2026,TRUE,World Cup Sponsor — Official Banking Partner
+10,10,2,2023-2026,TRUE,World Cup Sponsor
+11,11,2,2023-2026,TRUE,World Cup Sponsor
+12,12,2,2023-2026,TRUE,World Cup Sponsor
+13,13,2,2023-2026,TRUE,World Cup Sponsor
+14,14,2,2023-2026,TRUE,World Cup Sponsor
+15,15,2,2023-2026,TRUE,World Cup Sponsor
+16,16,3,2023-2026,TRUE,Regional Supporter — confirmed per FIFA tournament page
+17,17,3,2023-2026,TRUE,Regional Supporter — confirmed per FIFA tournament page
+18,18,3,2023-2026,TRUE,Regional Supporter — confirmed per FIFA tournament page
+19,19,3,2023-2026,TRUE,Regional Supporter — confirmed per FIFA tournament page
+20,20,3,2023-2026,TRUE,Regional Supporter — confirmed per FIFA tournament page
+21,21,3,2023-2026,TRUE,Regional Supporter / Official Supplier — confirmed per FIFA tournament page

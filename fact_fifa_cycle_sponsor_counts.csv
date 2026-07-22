@@ -1,0 +1,13 @@
+RECORD_ID,TOURNAMENT_YEAR,TIER_ID,SPONSOR_COUNT,IS_FINAL_COUNT,SOURCE_NOTE
+1,2018,1,7,TRUE,"FIFA Partners — Russia 2018, per FIFA/Hookit reporting"
+2,2018,2,5,TRUE,World Cup Sponsors — Russia 2018
+3,2018,3,7,TRUE,Regional Supporters — Russia 2018
+4,2022,1,7,TRUE,"FIFA Partners — Qatar 2022, per FIFA Annual Report"
+5,2022,2,7,TRUE,"World Cup Sponsors — Qatar 2022, per FIFA Annual Report"
+6,2022,3,18,TRUE,"Regional Supporters — Qatar 2022, per FIFA Annual Report (32 total partners+sponsors)"
+7,2026,1,7,TRUE,"FIFA Partners — USA/Canada/Mexico 2026, confirmed roster"
+8,2026,2,8,TRUE,"World Cup Sponsors — USA/Canada/Mexico 2026, confirmed roster"
+9,2026,3,6,FALSE,"Regional/Host City Supporters — 2026, still being signed, not final"
+10,2030,1,,FALSE,"FIFA Partners — 2030, TBD"
+11,2030,2,,FALSE,"World Cup Sponsors — 2030, TBD"
+12,2030,3,,FALSE,"Regional Supporters — 2030, TBD"

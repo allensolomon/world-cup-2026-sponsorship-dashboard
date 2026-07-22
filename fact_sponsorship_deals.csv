@@ -1,0 +1,22 @@
+DEAL_ID,VENUE_ID,ORG_ID,TIER_ID,ANNUAL_VALUE_USD,VALUE_BASIS,ACTIVATION_FOCUS,CONTRACT_START_DATE,CONTRACT_END_DATE
+1,1,1,1,100000000.00,reported_aggregate,Official Match Ball / Kit Supply,2023-01-01,2026-12-31
+2,1,2,1,30000000.00,reported_aggregate,Beverage Pouring Rights,2023-01-01,2026-12-31
+3,2,3,1,25000000.00,reported_aggregate,Payment Technology / Fan Pay,2023-01-01,2034-12-31
+4,6,4,1,20000000.00,reported_aggregate,Official Airline Partner,2018-01-01,2030-12-31
+5,10,5,1,100000000.00,reported_aggregate,Energy Sector Branding,2023-01-01,2027-12-31
+6,11,6,1,20000000.00,reported_aggregate,Official Vehicle Partner,2023-01-01,2026-12-31
+7,12,7,1,15000000.00,reported_aggregate,Technology Infrastructure,2023-01-01,2026-12-31
+8,1,8,2,15000000.00,reported_aggregate,Official Beer Sponsor,2023-01-01,2026-12-31
+9,3,9,2,15000000.00,reported_aggregate,Official Banking Partner,2023-01-01,2026-12-31
+10,4,10,2,12000000.00,reported_aggregate,Fan Zone / Food Service,2023-01-01,2026-12-31
+11,9,11,2,10000000.00,reported_aggregate,Snack/Concessions Branding,2023-01-01,2026-12-31
+12,15,12,2,10000000.00,reported_aggregate,Dairy/Beverage Branding,2023-01-01,2026-12-31
+13,16,13,2,10000000.00,reported_aggregate,Consumer Goods Activation,2023-01-01,2026-12-31
+14,13,14,2,12000000.00,reported_aggregate,Telecom Infrastructure,2023-01-01,2026-12-31
+15,8,15,2,10000000.00,reported_aggregate,Electronics/Display Branding,2023-01-01,2026-12-31
+16,5,16,3,1200000.00,estimated,Local Fan Zone Retail Activation,2026-03-01,2026-08-30
+17,14,17,3,800000.00,estimated,Automotive Local Branding,2026-03-01,2026-08-30
+18,4,18,3,5000000.00,estimated,Venue Logistics,2026-02-01,2026-10-01
+19,7,19,3,900000.00,estimated,Hospitality Activation,2026-04-01,2026-08-30
+20,2,20,3,1500000.00,estimated,Fan Housing Partnership,2026-03-01,2026-08-30
+21,9,21,3,2000000.00,estimated,Regional Travel Partner,2026-01-01,2026-12-31

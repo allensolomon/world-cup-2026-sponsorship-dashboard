@@ -1,0 +1,10 @@
+RECORD_ID,CITY_NAME,METRIC_TYPE,METRIC_LABEL,VALUE_USD_MILLIONS,VALUE_PCT,SOURCE_NOTE
+1,Los Angeles,city_specific,"New sponsorship investment, past year",178.0,,"SponsorUnited 2025 Markets Report, via Goal.com Oct 2025"
+2,New York/New Jersey,city_specific,"New sponsorship investment, past year",124.0,,"SponsorUnited 2025 Markets Report, via Goal.com Oct 2025"
+3,San Francisco Bay Area,city_specific,"New sponsorship investment, past year",55.0,,"SponsorUnited 2025 Markets Report, via Goal.com Oct 2025"
+4,,aggregate_all_hosts,"Total new sponsorship investment, all 2026 host cities (US/Canada)",725.0,,"SponsorUnited 2025 Markets Report, via Goal.com Oct 2025"
+5,,market_context,"Total North American team sponsorship market, all cities (context)",9000.0,,"SponsorUnited 2025 Markets Report — host cities are ""nearly half"" of this total"
+6,,market_context,"Soccer sponsorship revenue growth in host-city markets, 3-year",,21.0,SponsorUnited 2025 Markets Report
+7,,market_context,"Branded social engagement growth, soccer, host-city markets",,331.0,SponsorUnited 2025 Markets Report
+8,,market_context,Soccer share of total team sponsorship revenue in host-city markets,,9.0,SponsorUnited 2025 Markets Report
+9,,market_context,"Host-city sponsorship economy, 13 markets (all sports)",4500.0,,"SponsorUnited 2025 Markets Report, via Goal.com (Oct 2025)"

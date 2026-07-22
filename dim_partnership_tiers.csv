@@ -1,0 +1,4 @@
+TIER_ID,TIER_NAME,IS_FIFA_EXCLUSIVE
+1,FIFA Partner,TRUE
+2,World Cup Sponsor,TRUE
+3,Regional Supporter,FALSE
